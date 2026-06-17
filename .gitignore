@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Env
+.env
+
+# PyCharm
+.idea/
+
+# Docs (local only for now)
+/docs/
+
+# OS
+.DS_Store
